@@ -1,0 +1,31 @@
+# Firmware removed from armbian-firmware for every device, one path per line,
+# relative to lib/firmware; shell globs allowed. Only firmware no Radxa board
+# can use: DVB tuners and chips from other vendors' boards. Device specific
+# removals go in firmware/<device>.list.
+
+# DVB tuners
+dvb*
+xc3028*
+xc4000*
+
+# NXP i.MX, Samsung and other vendors' VPU/GPU
+imx
+sdma
+s5p-mfc-v8.fw
+v4l-coda*
+nvidia
+powervr
+
+# SDIO modules of non Radxa boards
+xr819
+uwe5621ds
+uwe5622
+wcnmodem.bin
+ssv*
+eagle_fw_*
+seekwave
+
+# Others
+nanosic
+novatek
+hinlink-h88k-*.bin

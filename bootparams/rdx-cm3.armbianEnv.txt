@@ -1,0 +1,13 @@
+verbosity=1
+bootlogo=false
+console=both
+overlay_prefix=rockchip-rk3566 rockchip-rk3568
+fdtfile=rockchip/rk3566-radxa-cm3-rpi-cm4-io.dtb
+rootdev=UUID=
+rootfstype=ext4
+usbstoragequirks=0x2537:0x1066:u,0x2537:0x1068:u
+extraargs=cma=256M imgpart=UUID= bootpart=UUID= datapart=UUID= uuidconfig=armbianEnv.txt imgfile=/volumio_current.sqsh net.ifnames=0 hwver=rdx-cm3
+overlays=radxa-cm3-i2s1-m1-gpio3c6-d2-pcm5102a radxa-cm3-spdif-m2-gpio4c4-j1-pin70 radxa-cm3-hdmi-audio-disable radxa-cm3-uart3-m0-gpio1a1-a0-j1-pin44-46
+user_overlays=
+param_gpio_high=
+param_gpio_low=

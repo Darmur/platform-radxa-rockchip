@@ -1,0 +1,34 @@
+# Firmware removed for rdx-cm3, on top of remove.list. The CM3 module has a
+# Broadcom BCM4345 SDIO Wi-Fi/BT; USB Wi-Fi, Bluetooth and Ethernet dongles
+# stay supported.
+
+# Qualcomm and Intel PCIe/SoC
+qcom
+ath10k
+ath11k
+ath12k
+iwlwifi-*
+intel
+adsp.*
+adsp_dtb.*
+cnm
+
+# SDIO modules of other boards
+rkwifi
+ap6210
+ap6212
+ap6275p
+aic8800
+ti-connectivity
+
+# GPU, VPU and DSP of other SoCs
+arm
+vpu
+video
+meson
+
+# Others
+airoha
+awinic
+cirrus
+updates
